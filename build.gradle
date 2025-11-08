@@ -1,0 +1,40 @@
+plugins {
+    id("java")
+}
+
+group = 'qa.figueiredo.nicolas'
+version = "1.0-SNAPSHOT"
+sourceCompatibility = '17'
+compileJava.options.encoding = 'UTF-8'
+
+
+repositories {
+    mavenCentral()
+}
+
+ext{
+    set('encoding', "UTF-8")
+}
+
+dependencies {
+    // Dependencias Rest-Assured
+    implementation 'io.rest-assured:rest-assured:5.5.6'
+
+    // Dependencia Engine de Testes
+    implementation 'org.testng:testng:7.11.0'
+
+
+    // Dependencia para geração de massa de dados
+    implementation 'com.github.javafaker:javafaker:1.0.2'
+
+    // Dependencia para geração de classes de objetos
+    compileOnly 'org.projectlombok:lombok:1.18.42'
+    annotationProcessor 'org.projectlombok:lombok:1.18.42'
+
+    // Dependencia para leitura de arquivos .properties
+    implementation 'org.aeonbits.owner:owner:1.0.12'
+}
+
+test {
+    useTestNG()
+}
