@@ -1,4 +1,4 @@
-# fake-store-api-test
+# FAKE STORE API TEST
 
 Template de projeto de teste utilizando Rest Assured para testes integrados de APIs REST
 Este projeto tem como objetivo auxiliar na estrutura inicial de um projeto de testes integrado funcionais para APIs Rest.
