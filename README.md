@@ -19,12 +19,14 @@ Este projeto tem como objetivo auxiliar na estrutura inicial de um projeto de te
     - https://gitlab.sicredi.net/qualidade/templates/smoke
 
 ## Tecnologias e Bibliotecas
-- Java 17
+- Java 21
 - Gradle
-- [TestNG](https://testng.org/doc/)
+- [TestNG 7.11.0](https://testng.org/doc/)
 - [Rest Assured 5.4.0](https://github.com/rest-assured/rest-assured/wiki/GettingStarted)
 - [Json Schema Validator](https://github.com/rest-assured/rest-assured/wiki/Usage#json-schema-validation)
 - [Lombok 1.18.32](https://projectlombok.org/)
+- [Java Faker 1.0.2](https://github.com/DiUS/java-faker)
+- [Owner 1.0.12](https://github.com/owner/owner)
 - [Tm4j-Integration](https://gitlab.sicredi.net/common/qa/tm4j-integration)
 - [Gerador Massa Dados](https://gitlab.sicredi.net/qualidade/gerador-massa-dados)
 
