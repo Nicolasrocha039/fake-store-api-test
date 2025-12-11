@@ -4,7 +4,7 @@ plugins {
 
 group = 'qa.figueiredo.nicolas'
 version = "1.0-SNAPSHOT"
-sourceCompatibility = '17'
+sourceCompatibility = '21'
 compileJava.options.encoding = 'UTF-8'
 
 
