@@ -3,7 +3,7 @@
 Template de projeto de teste utilizando Rest Assured para testes integrados de APIs REST
 Este projeto tem como objetivo auxiliar na estrutura inicial de um projeto de testes integrado funcionais para APIs Rest.
 
-## [Estratégia de Testes](https://wiki.sicredi.io/pages/viewpage.action?pageId=212111754)
+## Estratégia de Testes
 - Testes de Healthcheck
     - Pacote de testes que visa validar a saúde da API, deveria ser o primeiro nível de teste.
 - Testes de Contrato
@@ -15,8 +15,6 @@ Este projeto tem como objetivo auxiliar na estrutura inicial de um projeto de te
 
 ### Estratégia de Smoke Test
 - Estes testes devem ficar em um repositório de projeto separado.
-  - Acesse a documentação para mais detalhes de smoke-test: 
-    - https://gitlab.sicredi.net/qualidade/templates/smoke
 
 ## Tecnologias e Bibliotecas
 - Java 21
