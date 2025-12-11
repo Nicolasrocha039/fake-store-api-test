@@ -22,9 +22,9 @@ Este projeto tem como objetivo auxiliar na estrutura inicial de um projeto de te
 - Java 17
 - Gradle
 - [TestNG](https://testng.org/doc/)
-- [Rest Assured](https://github.com/rest-assured/rest-assured/wiki/GettingStarted)
+- [Rest Assured 5.4.0](https://github.com/rest-assured/rest-assured/wiki/GettingStarted)
 - [Json Schema Validator](https://github.com/rest-assured/rest-assured/wiki/Usage#json-schema-validation)
-- [Lombok](https://projectlombok.org/)
+- [Lombok 1.18.32](https://projectlombok.org/)
 - [Tm4j-Integration](https://gitlab.sicredi.net/common/qa/tm4j-integration)
 - [Gerador Massa Dados](https://gitlab.sicredi.net/qualidade/gerador-massa-dados)
 
