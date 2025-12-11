@@ -1,4 +1,4 @@
-# {{COMPONENT.NAME}}
+# Template Testes API REST
 
 Template de projeto de teste utilizando Rest Assured para testes integrados de APIs REST
 Este projeto tem como objetivo auxiliar na estrutura inicial de um projeto de testes integrado funcionais para APIs Rest.
