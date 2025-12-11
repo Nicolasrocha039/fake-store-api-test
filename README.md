@@ -27,8 +27,7 @@ Este projeto tem como objetivo auxiliar na estrutura inicial de um projeto de te
 - [Lombok 1.18.32](https://projectlombok.org/)
 - [Java Faker 1.0.2](https://github.com/DiUS/java-faker)
 - [Owner 1.0.12](https://github.com/owner/owner)
-- [Tm4j-Integration](https://gitlab.sicredi.net/common/qa/tm4j-integration)
-- [Gerador Massa Dados](https://gitlab.sicredi.net/qualidade/gerador-massa-dados)
+
 
 ## Padrões de Projeto
 - Orientação a Objetos
